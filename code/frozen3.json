@@ -1,0 +1,23 @@
+{
+ "kappa": "inf",
+ "eta": 0.1,
+ "tqa_e": 0.02,
+ "tqa_b": 0.5,
+ "frontier": [
+  0.02,
+  0.05,
+  0.2,
+  0.4
+ ],
+ "R": 28,
+ "prev_days": 14,
+ "rule": "on development data only (Taxi, Bike, Wind, Wiki, windows 1-4): smallest sum of average coverage error and series deviation such that, relative to the same donor pool without personalisation, decile loss rises by at most 0.5 points and tail loss by at most 1.5 points; TQA-B exceeds the limit for every value, smallest value taken",
+ "delay": "all feedback steps (proposed, TQA-E, PID, ACI) are divided by the feedback delay in origins",
+ "new_panels": [
+  "divvy",
+  "cabi",
+  "auwind",
+  "npm"
+ ],
+ "frozen_at": "2026-12-23 11:43:36"
+}

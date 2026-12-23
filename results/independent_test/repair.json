@@ -1,0 +1,1 @@
+{"repair": "final3.py: targets beyond the last observation padded with NaN (window 4 of the two bike panels); the first attempt stopped with a shape error before any result was written", "at": "2026-12-23 11:48:04"}

@@ -1,0 +1,15 @@
+{
+ "frozen_at": "2026-12-23 12:56:57",
+ "code_sha256": {
+  "common.py": "677857b7249b5ddc5a34096247f7d839c44d305259d166bfe18f3fb1cfb57296",
+  "calib2.py": "5c99321aa3d2d75ba80571181f1124ef48533395dcace7eb707eae9f478545b2",
+  "calib3.py": "c04f0d35604156ef47b71fbd60033aae585746bab12d82d6eab5e0afa95a8d47",
+  "stag.py": "a406f177c7a068ac671dd4ec79886b252e0d4d43c685e5541ff8133865c1ce9a",
+  "forecast.py": "26e9b032074b0d7aab56d9daf4784e070cb03f6fdec407ab25b07ebff2a7646a",
+  "r3_fc.py": "1dbcafda2e84931fb88587ca94e069199254a28d38caf21a3f3a7adc254435cb",
+  "r3_eval.py": "f3a8fb7d8d439db6a78f73785b1b5444aef5f1449da5625f677f8d66bac096bc",
+  "r3_test.py": "346708f97aabe183da20770709e3ed1ee278a8dc484f086c4d038266edcfe0ac",
+  "frozen3.json": "0affa5227b1757b18bb149b3dede9245e4826162d2084df51fbd4825ceaf2dbd"
+ },
+ "note": "settings unchanged from round 2 (frozen3.json); hypotheses in PROTOCOL_round3.md"
+}
